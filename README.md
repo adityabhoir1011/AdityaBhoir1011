@@ -1,4 +1,4 @@
-# 💫 About Me: <h1>Hey There, I'm Aditya bhoir, a Data Science Enthusiast from India</h1>
+# 💫 About Me: <h1>Hey There\n I'm Aditya bhoir, a Data Science Enthusiast from India</h1>
 🌱 I’m currently learning Data Science<br><br>💬 Skilled in Python, SQL, and data analytics tools like Power BI, Tabelue, Excel with a solid foundation in Machine learning.<br><br>📫 How to reach me adityabhoir1011@gmail.com
 
 
